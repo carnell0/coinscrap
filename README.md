@@ -77,7 +77,7 @@ rank,full_name,symbol,price,change_24h,market_cap,volume_24h
 ```json
 {
   "timestamp": "2025-11-25T17:25:26",
-  "total_cryptos": 100,
+  "total_cryptos": 12,
   "source": "https://coinmarketcap.com/",
   "cryptos": [...]
 }
@@ -109,7 +109,7 @@ MIT
 
 ## 👤 Auteur
 
-Votre nom
+Carnell Thon
 
 ## 🤝 Contribution
 
